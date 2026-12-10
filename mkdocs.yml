@@ -1,0 +1,19 @@
+site_name: Sample Help Center Audit
+site_description: A sample AI-readiness audit of a public help center — by Anna Zagorskikh
+site_author: Anna Zagorskikh
+site_url: https://annxen78.github.io/kb-audit-sample/
+theme:
+  name: material
+  palette:
+    primary: teal
+  features:
+    - navigation.sections
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+nav:
+  - Audit report: index.md
