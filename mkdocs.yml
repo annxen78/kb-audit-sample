@@ -1,19 +1,28 @@
-site_name: Sample Help Center Audit
+site_name: Docs That Work
 site_description: A sample AI-readiness audit of a public help center — by Anna Zagorskikh
 site_author: Anna Zagorskikh
 site_url: https://annxen78.github.io/kb-audit-sample/
+copyright: © 2026 Anna Zagorskikh · docsthatwork@gmail.com
 theme:
   name: material
+  font:
+    text: Inter
   palette:
-    primary: teal
+    scheme: default
+    primary: custom
+    accent: custom
   features:
-    - navigation.sections
     - content.code.copy
+extra:
+  generator: false
+extra_css:
+  - stylesheets/extra.css
 markdown_extensions:
   - tables
   - admonition
   - attr_list
+  - md_in_html
   - toc:
-      permalink: true
+      permalink: false
 nav:
   - Audit report: index.md
