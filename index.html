@@ -1,0 +1,582 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A sample AI-readiness audit of a public help center — by Anna Zagorskikh">
+      
+      
+        <meta name="author" content="Anna Zagorskikh">
+      
+      
+        <link rel="canonical" href="https://annxen78.github.io/kb-audit-sample/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>How your AI sees your docs — sample audit - Docs That Work</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sample-audit" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="Docs That Work" class="md-header__button md-logo" aria-label="Docs That Work" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Docs That Work
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              How your AI sees your docs — sample audit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Docs That Work" class="md-nav__button md-logo" aria-label="Docs That Work" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Docs That Work
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<h1 id="sample-audit">Sample audit</h1>
+<div class="screen hero">
+<p class="eyebrow">Sample help center audit</p>
+<h1 id="how-your-ai-sees-your-docs">How your AI sees your docs</h1>
+<p class="small">I audited the public help center of a customer-support SaaS platform, without the company's involvement and with names removed. The goal: to show what an AI agent actually receives from a typical help center — and where its answers break.</p>
+</div>
+<div class="screen">
+<p class="eyebrow">01 · In short</p>
+<h2 id="fine-for-people-confusing-for-the-bot">FINE FOR PEOPLE — CONFUSING FOR THE BOT</h2>
+<p>For people, this help center works well: clear titles, numbered steps, a logical structure.</p>
+<p>The AI agent reads the same pages differently. It gets two answers to the same question, screenshots that disappear, and one feature under two names. So it answers confidently — and sometimes wrong.</p>
+<p><strong>AI readiness: 6 out of 10 today, 8 out of 10 after the five fixes in the plan below.</strong> That's my assessment based on the findings, not a measured metric.</p>
+<p><strong>What I checked:</strong> one feature collection (21 articles), 3 articles read in full, what the AI receives ("Copy for LLM" export and llms.txt), and 2 live questions to the platform's own AI agent.</p>
+</div>
+<div class="screen">
+<p class="eyebrow">02 · Main problems</p>
+<h2 id="what-breaks-the-bots-answers">What breaks the bot's answers</h2>
+<div class="cards">
+<div class="card">
+<h3 id="contradictions">Contradictions</h3>
+<p>Two places in the docs say different things. The bot picks one and never mentions the other.</p>
+<p class="cost"><b>If you leave it:</b> customers get the wrong answer and open a ticket anyway.</p>
+</div>
+<div class="card">
+<h3 id="images-disappear">Images disappear</h3>
+<p>People see the screenshots. The AI gets empty links.</p>
+<p class="cost"><b>If you leave it:</b> any step shown only on a screenshot doesn't exist for the bot.</p>
+</div>
+<div class="card">
+<h3 id="one-feature-two-names">One feature, two names</h3>
+<p>For the bot, these are two different things. It can mix them up or miss the right article.</p>
+<p class="cost"><b>If you leave it:</b> the bot answers about the wrong thing — confidently.</p>
+</div>
+</div>
+</div>
+<div class="screen">
+<p class="eyebrow">03 · Live test</p>
+<h2 id="what-happened-when-we-tested-it">What happened when we tested it</h2>
+<div class="cards two">
+<div class="card test">
+<div class="ask"><span class="lbl">We asked the platform's agent</span>Is access to the feature on by default, or does each teammate need it enabled?</div>
+<div class="reply"><span class="lbl">The agent answered</span>"On by default for all teammates." No doubt, no caveat.</div>
+<div class="note"><b>The same FAQ also says:</b> "Each teammate needs the permission enabled individually."<br><b>What happens next:</b> the customer believes access is on. If the other answer is the true one, a teammate can't get in — and the only way to find out is to write to support.</div>
+</div>
+<div class="card test">
+<div class="ask"><span class="lbl">We copied an article for the agent</span>using the help center's own "Copy for LLM" button — the text an AI tool receives.</div>
+<div class="reply"><span class="lbl">The agent got</span>30 screenshot links, not one word about what's on them. About an hour later, 29 of the 30 links had stopped working.</div>
+<div class="note"><b>What happens next:</b> any AI tool that stored this text — a support agent, a knowledge base, a RAG pipeline — now holds an article with 29 dead images and no descriptions.</div>
+</div>
+</div>
+<p class="punch">The agent sounds confident either way.<br>You won't see the problem in the chat.</p>
+</div>
+<div class="screen">
+<p class="eyebrow">04 · All findings</p>
+<h2 id="17-findings-with-the-exact-fix-for-each">17 findings, with the exact fix for each</h2>
+<p class="legend">🔴 High — the bot answers wrong · 🟡 Medium — weakens answers or navigation · ⚪ Low — minor</p>
+<table>
+<thead>
+<tr>
+<th>What we found</th>
+<th>Where</th>
+<th>Rule broken</th>
+<th>Fix</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"On by default" vs "enabled individually" — the AI picks one silently</td>
+<td>Feature FAQ</td>
+<td>Contradiction between sections</td>
+<td>Confirm the current behaviour, keep one answer, link to it</td>
+<td>🔴 High</td>
+</tr>
+<tr>
+<td>"Can't modify workflows" vs "can edit a workflow step"</td>
+<td>Feature FAQ</td>
+<td>Contradiction between sections</td>
+<td>Write one clear boundary: what it can and can't change</td>
+<td>🔴 High</td>
+</tr>
+<tr>
+<td>29 of 30 image links in the AI export expire in ~1 hour</td>
+<td>Workflows guide</td>
+<td>Meaning depends on images</td>
+<td>Export permanent image URLs</td>
+<td>🔴 High</td>
+</tr>
+<tr>
+<td>All 30 images have empty alt text — the AI gets links, no words</td>
+<td>Workflows guide</td>
+<td>Meaning depends on images</td>
+<td>Add one-line alt text to each screenshot</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>"Could not display content" twice in the export</td>
+<td>Workflows guide</td>
+<td>Embedded media not converted</td>
+<td>Describe embedded media in text</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>~400 lines, six topics in one article</td>
+<td>Workflows guide</td>
+<td>Article scope too wide</td>
+<td>Split drafts/versions and collaboration into own articles</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Same feature, two names across titles</td>
+<td>Feature collection</td>
+<td>Inconsistent terminology</td>
+<td>Pick one name and apply it everywhere</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>"Getting started" is 17th, after FAQs and billing</td>
+<td>Feature collection</td>
+<td>Entry point hard to find</td>
+<td>Move "Getting started" to position 1–2</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Questions are bold "###" text, not headings — 40+ answers merge into one block</td>
+<td>Feature FAQ</td>
+<td>Headings don't structure the page</td>
+<td>Make each question a real H3</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Capabilities listed twice, pricing answered twice</td>
+<td>Feature FAQ</td>
+<td>Duplicated facts</td>
+<td>Keep one place per fact and link to it</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Author and date on the page, missing in the export; date is relative</td>
+<td>Routines guide</td>
+<td>No update date for AI</td>
+<td>Add "Last updated: YYYY-MM-DD" to the export</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Answer doesn't restate the question: "Only if you set it up that way."</td>
+<td>Routines guide</td>
+<td>Answer not self-contained</td>
+<td>Restate the question inside the answer</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>All languages in one file, Portuguese first</td>
+<td>llms.txt</td>
+<td>AI map not language-specific</td>
+<td>Split llms.txt by language, English first</td>
+<td>🟡 Medium</td>
+</tr>
+<tr>
+<td>Community and Academy listed among documentation</td>
+<td>Home page</td>
+<td>Mixed content types</td>
+<td>Move them to a separate "Learn &amp; connect" block</td>
+<td>⚪ Low</td>
+</tr>
+<tr>
+<td>Title and sections all H1 in the export</td>
+<td>Routines guide</td>
+<td>Heading levels flattened</td>
+<td>Keep H1 for the title, H2/H3 for sections</td>
+<td>⚪ Low</td>
+</tr>
+<tr>
+<td>4 anchor links lead nowhere in the export</td>
+<td>Workflows guide</td>
+<td>Broken internal links</td>
+<td>Refer to sections by name</td>
+<td>⚪ Low</td>
+</tr>
+<tr>
+<td>Marketing-style answers with no specifics</td>
+<td>Feature FAQ</td>
+<td>Answer without facts</td>
+<td>Replace with concrete facts or remove</td>
+<td>⚪ Low</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="screen">
+<p class="eyebrow">05 · If nothing changes</p>
+<h2 id="what-it-costs-to-leave-it">What it costs to leave it</h2>
+<div class="cards two">
+<div class="card">
+<h3 id="wrong-answers-become-tickets">Wrong answers become tickets</h3>
+<p>The customer follows the agent's answer, it doesn't work, and they write to support. You pay twice: for the automation and for the person fixing its answer.</p>
+</div>
+<div class="card">
+<h3 id="customers-stop-trusting-the-agent">Customers stop trusting the agent</h3>
+<p>After one confident wrong answer, people skip the agent and go straight to a human. The automation is there, but nobody uses it.</p>
+</div>
+<div class="card">
+<h3 id="the-problem-grows-quietly">The problem grows quietly</h3>
+<p>Every new article, rename or product version adds another conflict. The agent never reports them — you only see them in the ticket queue.</p>
+</div>
+<div class="card">
+<h3 id="bad-copies-spread">Bad copies spread</h3>
+<p>AI tools that stored the export keep the dead images and missing descriptions, long after the help center itself is fixed.</p>
+</div>
+</div>
+</div>
+<div class="screen">
+<p class="eyebrow">06 · Plan</p>
+<h2 id="what-to-fix-next">What to fix next</h2>
+<ol>
+<li><strong>Resolve the two FAQ contradictions.</strong> One place per fact, everything else links to it. <em>High impact, low effort</em></li>
+<li><strong>Fix what the AI receives:</strong> permanent image links and a one-line description for each screenshot. <em>High impact, needs a developer</em></li>
+<li><strong>One name per feature</strong> across titles and text. <em>Low effort</em></li>
+<li><strong>Make FAQ questions real headings</strong> so each answer stands on its own. <em>Low effort</em></li>
+<li><strong>Split the 400-line article</strong> and move "Getting started" to the top. <em>Medium effort</em></li>
+</ol>
+<h2 id="whats-already-working">What's already working</h2>
+<ul>
+<li>Structure follows the platform's own best practice</li>
+<li>Task-based titles that start with a verb</li>
+<li>Numbered steps with Note / Tip labels</li>
+<li>Text that works without images</li>
+<li>An llms.txt file exists</li>
+</ul>
+</div>
+<div class="screen cta">
+<p class="eyebrow">Your help center</p>
+<h2 id="want-to-see-where-your-bot-breaks">Want to see where your bot breaks?</h2>
+<p><strong>Anna Zagorskikh</strong> — technical writer and documentation architect. I audit and fix help centers so customers and AI agents get the same right answer.</p>
+<p><span class="price">€290</span> pilot audit of one section (~30 articles) · 5 working days · for the first 3 clients</p>
+<p>A paid audit follows the same format — on your help center, with your goals.</p>
+<p>Not sure yet? Send me a link to the section you care about most — I'll send you one concrete finding, free.</p>
+<p><a class="md-button md-button--primary" href="mailto:docsthatwork@gmail.com">Email me</a> <a class="md-button" href="https://www.linkedin.com/in/anna-zagorskikh/">LinkedIn</a></p>
+<p class="legend">How this audit was done: every page checked against a five-part rubric (structure, coverage, findability, consistency, AI readiness), then compared with what the AI actually receives — the Markdown export, llms.txt and live answers from the AI agent.</p>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Anna Zagorskikh · docsthatwork@gmail.com
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
